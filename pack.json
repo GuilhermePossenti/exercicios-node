@@ -1,0 +1,16 @@
+{
+  "name": "exercicios-nodejs",
+  "version": "1.0.0",
+  "description": "Exercícios básicos de Node.js",
+  "main": "ex01-hello.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "exercicios"
+  ],
+  "author": "",
+  "license": "ISC"
+}
